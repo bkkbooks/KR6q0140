@@ -1,0 +1,680 @@
+canonical_identifier: bkk:krp/KR6q0140/X/v1
+canonical_location: https://kanripo.org/bkk/KR6q0140/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 叢林校定清規總要
+  identifiers:
+    krp: KR6q0140
+    cbeta: X63n1249
+    cbeta_old_id: X63n1249
+    authorityid: CA0000381
+    json_key: X1249
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X63/X63n1249.xml
+    old_id: X63n1249
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0140_000-X.yaml, hash: 'sha256:6a0dc2aa3cf2984f5b1d64c34532c33d85e3b42597f822165bccaa1b46181cb0'}
+  - {seq: 1, filename: KR6q0140_001-X.yaml, hash: 'sha256:e30b5e3019a571935a156a61e89a1020b780cb8c5e5ccffcc2e203651d085170'}
+  - {seq: 2, filename: KR6q0140_002-X.yaml, hash: 'sha256:f49255e64d52be7ad4a7c4e45dd060c00f5fd91e8f88d16412a0f305d8ef9e06'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0140_000-X.markers.yaml, hash: 'sha256:0fe747c414461ea79912b07f46fdeb907d466ea50b69fbed4212209bf7d17783'}
+  - {seq: 1, role: markers, filename: assets/KR6q0140_001-X.markers.yaml, hash: 'sha256:bb77bc90f2a7ff272a376d82157268db1b679a2211bd735aab4fcd1a968c0bdc'}
+  - {seq: 2, role: markers, filename: assets/KR6q0140_002-X.markers.yaml, hash: 'sha256:dfb02739bc05d8cd07fdf30992223b1219d0c0c6ea6687715b6767495cb355a2'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0140_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1249-A
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0140_X_000-mulu-2
+    span:
+    - front
+    - 211
+    - 211
+  label: 叢林校定清規總要目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 16772
+  label: 叢林校定清規總要卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 告香依戒出班燒香之圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-2
+    span:
+    - body
+    - 21
+    - 21
+  label: 告香普說立班之圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-3
+    span:
+    - body
+    - 30
+    - 30
+  label: 四節住持特為首座大眾僧堂茶圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-4
+    span:
+    - body
+    - 45
+    - 45
+  label: 四節知事特為首座大眾僧堂茶湯之圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-5
+    span:
+    - body
+    - 62
+    - 62
+  label: 四節前堂特為後堂大眾僧堂茶圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-6
+    span:
+    - body
+    - 77
+    - 77
+  label: 僧堂鉢位十六板首之圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-7
+    span:
+    - body
+    - 88
+    - 88
+  label: 諸山法眷特為住持煎點寢堂廟坐之圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-8
+    span:
+    - body
+    - 105
+    - 105
+  label: 諸山特為住持煎點寢堂分手坐位之圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-9
+    span:
+    - body
+    - 122
+    - 122
+  label: 特為新舊兩班茶湯管待之圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-10
+    span:
+    - body
+    - 135
+    - 135
+  label: 夏前住持特為新挂搭茶六出之圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-11
+    span:
+    - body
+    - 150
+    - 150
+  label: 夏前知事頭首特為新挂搭茶八出之圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-12
+    span:
+    - body
+    - 168
+    - 168
+  label: 新住持入院知事交寺記狀式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-13
+    span:
+    - body
+    - 226
+    - 226
+  label: 知事請新住持齋狀式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-14
+    span:
+    - body
+    - 305
+    - 305
+  label: 知事請新住持特為茶湯狀式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-15
+    span:
+    - body
+    - 373
+    - 373
+  label: 住持請新首座特為茶牓式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-16
+    span:
+    - body
+    - 435
+    - 435
+  label: 四節住持免人事牓式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-17
+    span:
+    - body
+    - 527
+    - 527
+  label: 四節茶湯牓狀式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-18
+    span:
+    - body
+    - 781
+    - 781
+  label: 夏前請新挂搭特為茶單式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-19
+    span:
+    - body
+    - 954
+    - 954
+  label: 報兄弟謝挂搭牓式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-20
+    span:
+    - body
+    - 1002
+    - 1002
+  label: 住持知事頭首回禮新挂搭牓式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-21
+    span:
+    - body
+    - 1084
+    - 1084
+  label: 眾寮解結特為湯狀式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-22
+    span:
+    - body
+    - 1163
+    - 1163
+  label: 頭首點眾寮江湖茶請目式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-23
+    span:
+    - body
+    - 1232
+    - 1232
+  label: 諸山尊宿相見請升座狀式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-24
+    span:
+    - body
+    - 1286
+    - 1286
+  label: 聖節給暫到牓式
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-25
+    span:
+    - body
+    - 1324
+    - 1324
+  label: 專使請住持住持受請
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-26
+    span:
+    - body
+    - 2950
+    - 2950
+  label: 新住持入院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-27
+    span:
+    - body
+    - 5780
+    - 5780
+  label: 進退兩班
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-28
+    span:
+    - body
+    - 8340
+    - 8340
+  label: 請立僧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-29
+    span:
+    - body
+    - 8717
+    - 8717
+  label: 解結冬年特為煎點茶湯
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-30
+    span:
+    - body
+    - 10683
+    - 10683
+  label: 特為小座湯
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-31
+    span:
+    - body
+    - 10848
+    - 10848
+  label: 夏前特為新挂搭茶
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-32
+    span:
+    - body
+    - 11580
+    - 11580
+  label: 眾寮解結
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-33
+    span:
+    - body
+    - 11755
+    - 11755
+  label: 頭首眾寮點江湖茶
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-34
+    span:
+    - body
+    - 11934
+    - 11934
+  label: 住持頭首行堂點茶
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-35
+    span:
+    - body
+    - 12233
+    - 12233
+  label: 法歲禮儀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-36
+    span:
+    - body
+    - 12807
+    - 12807
+  label: 特為住持煎點
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-37
+    span:
+    - body
+    - 13707
+    - 13707
+  label: 住持出入
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-38
+    span:
+    - body
+    - 14133
+    - 14133
+  label: 侍者職事
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0140_X_001-mulu-39
+    span:
+    - body
+    - 14691
+    - 14691
+  label: 兄弟相看禮儀
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 19482
+  label: 叢林校定清規總要卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 上堂普說小參
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-2
+    span:
+    - body
+    - 1608
+    - 1608
+  label: 告香入室請益
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-3
+    span:
+    - body
+    - 2941
+    - 2941
+  label: 坐禪坐堂放參
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-4
+    span:
+    - body
+    - 3569
+    - 3569
+  label: 念誦巡堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-5
+    span:
+    - body
+    - 4318
+    - 4318
+  label: 諸山尊宿相見
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-6
+    span:
+    - body
+    - 5257
+    - 5257
+  label: 聖節啟建滿散
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-7
+    span:
+    - body
+    - 5652
+    - 5652
+  label: 請楞嚴頭
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-8
+    span:
+    - body
+    - 5742
+    - 5742
+  label: 建散楞嚴會
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-9
+    span:
+    - body
+    - 6101
+    - 6101
+  label: 四節土地堂念誦
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-10
+    span:
+    - body
+    - 6483
+    - 6483
+  label: 排鉢位
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-11
+    span:
+    - body
+    - 6535
+    - 6535
+  label: 鐘魚鼓板
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-12
+    span:
+    - body
+    - 7053
+    - 7053
+  label: 進退寮主
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-13
+    span:
+    - body
+    - 7239
+    - 7239
+  label: 病僧念誦
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-14
+    span:
+    - body
+    - 7466
+    - 7466
+  label: 當代住持涅槃
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-15
+    span:
+    - body
+    - 10070
+    - 10070
+  label: 諸山尊宿遷化遺書
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-16
+    span:
+    - body
+    - 10879
+    - 10879
+  label: 亡僧
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-17
+    span:
+    - body
+    - 12537
+    - 12537
+  label: 法嗣師忌辰
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-18
+    span:
+    - body
+    - 12939
+    - 12939
+  label: 祖師忌辰
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-19
+    span:
+    - body
+    - 13362
+    - 13362
+  label: 月分須知
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-20
+    span:
+    - body
+    - 15975
+    - 15975
+  label: 無量壽禪師日用小清規
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-21
+    span:
+    - body
+    - 19255
+    - 19255
+  label: No. 1249-B
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0140_X_002-mulu-22
+    span:
+    - body
+    - 19378
+    - 19378
+  label: No. 1249-C
+  type: mulu
+  level: 1
+hash: sha256:f6897d4472a49033cdbccf059c7a2a34fd66c52ef08968aeb2bccbd9015e3d98
