@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0140_000.yaml, hash: 'sha256:9779b4bb9a261944ab942e748d85161bf12496fff2f6fc81f281186f6eaccb5f'}
-  - {seq: 1, filename: KR6q0140_001.yaml, hash: 'sha256:62311088db092f27cb150b90bb782aad08776ca7af6f2e5c7094c68f8c987abd'}
-  - {seq: 2, filename: KR6q0140_002.yaml, hash: 'sha256:ca3d95188c3004732578f66483fc458bf241f0f61f74c4c7c30343ce7653a033'}
+  - {seq: 0, filename: KR6q0140_000.yaml, hash: 'sha256:6a0dc2aa3cf2984f5b1d64c34532c33d85e3b42597f822165bccaa1b46181cb0'}
+  - {seq: 1, filename: KR6q0140_001.yaml, hash: 'sha256:e30b5e3019a571935a156a61e89a1020b780cb8c5e5ccffcc2e203651d085170'}
+  - {seq: 2, filename: KR6q0140_002.yaml, hash: 'sha256:f49255e64d52be7ad4a7c4e45dd060c00f5fd91e8f88d16412a0f305d8ef9e06'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0140_000.markers.yaml, hash: 'sha256:666cfc5dfe117a41edfe902d8c8068bd292416b817d1c6413c74b1cb3ceae532'}
-  - {seq: 1, role: markers, filename: assets/KR6q0140_001.markers.yaml, hash: 'sha256:3e25184461f812e0acc48e64c7c3457d101325e9af743b01b16eb970eb195594'}
-  - {seq: 2, role: markers, filename: assets/KR6q0140_002.markers.yaml, hash: 'sha256:046e0db9ef62b337ec53c5209cb982c78bace413b9ecf5cd165596b671c2b980'}
+  - {seq: 0, role: markers, filename: assets/KR6q0140_000.markers.yaml, hash: 'sha256:ec1eda02baa69645fcbed4c7c03e063db51dae2c420d4f1a726f1f29cbea9a0b'}
+  - {seq: 1, role: markers, filename: assets/KR6q0140_001.markers.yaml, hash: 'sha256:71be4c266cd1bed0c6f8f420d181a910d0ebe86fe120e56bb297ef2bc89abb7f'}
+  - {seq: 2, role: markers, filename: assets/KR6q0140_002.markers.yaml, hash: 'sha256:767c984661e2b8ddce6bcf4ccc1f44e1e9c71109e7cc9e47fc6fa01ec0065d29'}
 table_of_contents:
 - ref:
     seq: 0
@@ -679,7 +679,4 @@ table_of_contents:
   label: No. 1249-C
   type: mulu
   level: 1
-hash: sha256:a1dcd8afeca8410c734db42a02312c09b47daf0439adff4d8175f61fbd4ce272
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:27fff71df0420fe56cd81901cd8a1b496a729177617cb5648d2293ea5ed9971f
