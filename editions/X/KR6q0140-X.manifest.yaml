@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0140_000-X.yaml, hash: 'sha256:6a0dc2aa3cf2984f5b1d64c34532c33d85e3b42597f822165bccaa1b46181cb0'}
+  - {seq: 0, filename: KR6q0140_000-X.yaml, hash: 'sha256:b8c207fd4e152e79042a2d5f30f5ff7b02e1c2d4f5aa48f62cea80252d855e07'}
   - {seq: 1, filename: KR6q0140_001-X.yaml, hash: 'sha256:e30b5e3019a571935a156a61e89a1020b780cb8c5e5ccffcc2e203651d085170'}
   - {seq: 2, filename: KR6q0140_002-X.yaml, hash: 'sha256:f49255e64d52be7ad4a7c4e45dd060c00f5fd91e8f88d16412a0f305d8ef9e06'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0140_000-X.markers.yaml, hash: 'sha256:0fe747c414461ea79912b07f46fdeb907d466ea50b69fbed4212209bf7d17783'}
+  - {seq: 0, role: markers, filename: assets/KR6q0140_000-X.markers.yaml, hash: 'sha256:d1e01692c85b907121f28ff48b3cd7b551f971ebeb5398f88e9f51d6d7492915'}
   - {seq: 1, role: markers, filename: assets/KR6q0140_001-X.markers.yaml, hash: 'sha256:bb77bc90f2a7ff272a376d82157268db1b679a2211bd735aab4fcd1a968c0bdc'}
   - {seq: 2, role: markers, filename: assets/KR6q0140_002-X.markers.yaml, hash: 'sha256:dfb02739bc05d8cd07fdf30992223b1219d0c0c6ea6687715b6767495cb355a2'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0140_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1249-A
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0140_X_000-mulu-2
     span:
-    - front
+    - body
     - 211
     - 211
   label: 叢林校定清規總要目錄
@@ -677,4 +677,4 @@ table_of_contents:
   label: No. 1249-C
   type: mulu
   level: 1
-hash: sha256:f6897d4472a49033cdbccf059c7a2a34fd66c52ef08968aeb2bccbd9015e3d98
+hash: sha256:90cf7e3593d4d0fb61c0f58f1a9233fc77f262e8db89e4c6101ad28bc4bda086
